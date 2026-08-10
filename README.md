@@ -155,7 +155,8 @@ I am available for:
 
 ⭐ Explore my [eCash POS Portfolio](https://github.com/phophobee/ecash-pos-portfolio)
 
+⭐ If you are looking for a developer to build or improve a business application, feel free to explore my projects.
+
 > Have a business process that is still manual or spreadsheet-based? Let's turn it into a practical software solution.
 
 ---
-⭐ If you are looking for a developer to build or improve a business application, feel free to explore my projects.
