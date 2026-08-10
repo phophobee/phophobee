@@ -40,33 +40,27 @@ My experience includes developing desktop applications, Point of Sale (POS), inv
 
 ## ⭐ Featured Project
 
-### eCash POS
+### [eCash POS — Retail & Business Management System](https://github.com/phophobee/ecash-pos-portfolio)
 
-**Retail & Business Management System**
+A Windows-based business management application designed for retail and small-to-medium businesses.
 
-A desktop-based business application designed to help retail businesses manage their daily operations.
-
-Key modules include:
+eCash integrates daily business operations into a single system, including:
 
 * Point of Sale
-* Product Management
-* Inventory
+* Sales Management
 * Purchasing
-* Sales
-* Multi Unit
-* Multi Price
-* Customer Management
-* Supplier Management
+* Inventory
+* Product Management
+* Customer & Supplier Management
 * Accounts Receivable
 * Accounts Payable
 * Stock Opname
-* Business Reports
-* Barcode
-* Thermal Printer
+* Business Reporting
+* Barcode & Thermal Printer Support
 
-**Technology:** VB.NET · DevExpress · SQL Server / MySQL
+**Technology:** VB.NET · .NET · DevExpress · SQL Server · MySQL
 
-> Detailed project documentation and screenshots will be added to this portfolio.
+📸 **[View eCash Portfolio & Case Study →](https://github.com/phophobee/ecash-pos-portfolio)**
 
 ---
 
