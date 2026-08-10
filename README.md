@@ -64,6 +64,32 @@ eCash integrates daily business operations into a single system, including:
 
 ---
 
+## 🧩 Business Software Expertise
+
+My experience covers the development of business applications with real-world operational requirements.
+
+```text
+Business Process
+       ↓
+Application Design
+       ↓
+Database Design
+       ↓
+Transaction Processing
+       ↓
+Inventory & Financial Logic
+       ↓
+Reporting
+       ↓
+Hardware Integration
+       ↓
+Deployment & Maintenance
+```
+
+This experience allows me to work not only on the user interface, but also on the underlying business logic and database processes required by operational software.
+
+---
+
 ## 🛠️ Services
 
 I am available for:
@@ -80,6 +106,24 @@ I am available for:
 
 ---
 
+## 💼 What I Can Help Your Business With
+
+### Replace Manual Excel Processes
+
+If your business still relies on multiple Excel files for sales, inventory, purchasing, or reporting, I can help transform those workflows into an integrated business application.
+
+### Build Custom Business Software
+
+I can develop applications tailored to your specific business processes instead of forcing your business to adapt to generic software.
+
+### Improve Existing Applications
+
+I can help maintain, debug, extend, and improve existing VB.NET, .NET, database, or desktop applications.
+
+### Build POS & Inventory Systems
+
+I have practical experience developing retail systems involving sales, purchasing, inventory, pricing, customers, suppliers, receivables, payables, reporting, barcode scanners, and thermal printers.
+
 ## 🎯 My Approach
 
 I focus on building software that is not only functional, but also practical for real-world business operations.
@@ -88,16 +132,30 @@ My goal is to transform manual or spreadsheet-based processes into reliable, int
 
 ---
 
-## 📫 Contact
+## 📫 Work With Me
 
-**Hanina Aplikasi**
+Looking for a developer to build or improve a business application?
 
-Business Software & Custom Application Development
+I am available for:
 
-GitHub: [github.com/phophobee](https://github.com/phophobee)
+* Custom Business Software
+* POS & Inventory Systems
+* Desktop Application Development
+* VB.NET / C# Development
+* DevExpress Applications
+* SQL Server / MySQL Development
+* Legacy Application Maintenance
+* Business Process Automation
 
-More portfolio projects and contact information will be added soon.
+### Hanina Aplikasi
+
+**Business Software & Custom Application Development**
+
+🌐 GitHub: [github.com/phophobee](https://github.com/phophobee)
+
+⭐ Explore my [eCash POS Portfolio](https://github.com/phophobee/ecash-pos-portfolio)
+
+> Have a business process that is still manual or spreadsheet-based? Let's turn it into a practical software solution.
 
 ---
-
 ⭐ If you are looking for a developer to build or improve a business application, feel free to explore my projects.
